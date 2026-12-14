@@ -1,0 +1,18 @@
+"Id";"Tasarımcı";"Ayak izi";"Miktar";"Tasarım";"Tedarikçi ve hakem";
+1;"C1, C2, C3, C5, C6, C7, C8";"C_0805_2012Metric";7;"10n";;;
+2;"C4";"C_0805_2012Metric";1;"100n";;;
+3;"D1, D2, D3, D4";"SOT-323_SC-70";4;"BAT54W";;;
+4;"D5, D6, D7";"D_SOD-123";3;"D";;;
+5;"J1";"PinHeader_1x02_P2.54mm_Vertical";1;"Backboard1";;;
+6;"J2";"PinHeader_1x02_P2.54mm_Vertical";1;"Backboard2";;;
+7;"J3";"PinHeader_1x02_P2.54mm_Vertical";1;"Backboard3";;;
+8;"J4";"PinHeader_1x02_P2.54mm_Vertical";1;"Backboard4";;;
+9;"J5";"PinHeader_1x02_P2.54mm_Vertical";1;"Backboard5";;;
+10;"L1, L2, L3, L4, L5, L6, L7";"L_1210_3225Metric";7;"100u";;;
+11;"L8";"L_1210_3225Metric";1;"20u";;;
+12;"Q1, Q4, Q7, Q11";"SOT-23";4;"BENIM_PMOS";;;
+13;"Q2, Q3, Q5, Q6, Q8, Q9, Q10, Q12, Q13";"SOT-23";9;"Q_REF";;;
+14;"R1, R2, R3, R4";"R_0805_2012Metric";4;"5k";;;
+15;"R5, R6";"R_0805_2012Metric";2;"1M";;;
+16;"R7";"R_0805_2012Metric";1;"10k";;;
+17;"REF**, REF**1, REF**2, REF**3, REF**4, REF**5, REF**6, REF**7, REF**8, REF**9, REF**10, REF**11, REF**12, REF**13, REF**14, REF**15, REF**16, REF**17, REF**18, REF**19, REF**20, REF**21, REF**22, REF**23, REF**24, REF**25, REF**26, REF**27, REF**28, REF**29, REF**30, REF**31, REF**32, REF**33, REF**34, REF**35, REF**36, REF**37, REF**38, REF**39, REF**40, REF**41, REF**42, REF**43, REF**44, REF**45, REF**46, REF**47, REF**48, REF**49, REF**50, REF**51, REF**52, REF**53, REF**54, REF**55, REF**56, REF**57, REF**58, REF**59, REF**60, REF**61, REF**62, REF**63, REF**64, REF**65, REF**66, REF**67, REF**68, REF**69, REF**70, REF**71, REF**72, REF**73, REF**74, REF**75, REF**76, REF**77, REF**78, REF**79";"PinHeader_1x01_P2.54mm_Vertical";80;"PinHeader";;;
