@@ -15,7 +15,7 @@ This repository provides the open hardware schematics, PCB layout, manufacturing
 *Full 3D perspective of the assembled Rev 1.0 development board showing the transducer/tank headers, core `BR` blocks, passive conditioning array, and the 2.54 mm prototyping grid.*
 
 ---
-
+media/screenshot-2026-12-14-06%3A59%3A21.png
 ## Hardware Architecture & Block Breakdown
 
 ![System Blocks](media/brs.png)
