@@ -67,7 +67,7 @@ To allow rapid hardware expansion without external breadboards, the right sectio
 | Angled Component View | Edge & Corner Geometry | Full Isometric View |
 | :---: | :---: | :---: |
 | ![Side View](media/side-eye.png) | ![Board Edge](media/edge.png) | ![Isometric Overview](media/general-not-zoom.png) |
-| *Low-profile SMD layout next to through-hole headers.* | *For now, the edge has been softened simply to ensure it doesn't cause any discomfort to your hand. In future versions, adjustments will be made to the pin placement to make it easier to carry in a bag or pocket. * | *Overall 100×80 mm form factor and prototyping area.* |
+| *Low-profile SMD layout next to through-hole headers.* | *For now, the edge has been softened simply to ensure it doesn't cause any discomfort to your hand. In future versions, adjustments will be made to the pin placement to make it easier to carry in a bag or pocket.* | *Overall 100×80 mm form factor and prototyping area.* |
 
 ![BR3 and Matrix Interface](media/ref-br-nd.png)
 *Close-up showing the routing boundary between `BR3` (`Q1`–`Q3`, `L5`, `D5`) and the `GND` / `+` rails of the prototyping matrix.*
