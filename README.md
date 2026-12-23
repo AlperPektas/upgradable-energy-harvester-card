@@ -1,4 +1,5 @@
-
+**hazır değil sadece taslak ve proje, fikir.
+this is not ready. Just task and my idea.**
 
 ![Board Overview](media/general.png)
 
